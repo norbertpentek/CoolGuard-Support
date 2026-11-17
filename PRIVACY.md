@@ -1,6 +1,6 @@
 # CoolGuard – Privacy Policy
 
-_Last updated: 6 November 2026_
+_Last updated: 17 November 2026_
 
 This policy covers CoolGuard for iPhone and its Apple Watch app. It does not describe the Android version.
 
@@ -61,7 +61,11 @@ These logs are not sent automatically. "Share Log (for Troubleshooting)" in the 
 
 ## Backups and storage
 
-CoolGuard stores its data in its own storage on your device and shared with its widget. It has no iCloud sync of its own. However, it does not exclude its files from iOS device backups. If you use iCloud Backup or back up to a computer, the backup may therefore include your Heat Log with coordinates, your sleep data with imported heart rate and sleep stages, your settings and the diagnostic logs. Your backup settings and the provider of the backup determine how that copy is stored.
+CoolGuard stores its data in its own storage on your device and shared with its widget. It has no iCloud sync of its own.
+
+From version 1.4.2, CoolGuard excludes its copy of the heart rate and sleep stages imported from Apple Health from iOS device backups. The original data stays in Apple Health.
+
+CoolGuard does not exclude its other files from backups. If you use iCloud Backup or back up to a computer, the backup may therefore include your Heat Log with coordinates, the sleep data CoolGuard measured itself, your settings and the diagnostic logs. The settings include the calibration values that CoolGuard calculates from imported data to estimate your sleep. Backups made with earlier versions may also contain imported heart rate and sleep stages. Your backup settings and the provider of the backup determine how that copy is stored.
 
 CoolGuard relies on the protection built into iOS and adds no encryption of its own.
 
@@ -94,7 +98,7 @@ If you have any questions about this policy: **norbert.p83@gmail.com**
 
 # CoolGuard – Adatvédelmi nyilatkozat (Magyar)
 
-_Utolsó frissítés: 2026. november 6._
+_Utolsó frissítés: 2026. november 17._
 
 Ez a nyilatkozat a CoolGuard iPhone-os változatára és az Apple Watch-appjára vonatkozik. Az androidos változatot nem írja le.
 
@@ -155,7 +159,11 @@ Ezek a naplók nem kerülnek automatikusan elküldésre. Az Alvásnapló „Napl
 
 ## Mentések és tárolás
 
-A CoolGuard az adatait a saját, a widgetjével is megosztott tárhelyén tárolja a készülékeden. Nincs saját iCloud-szinkronja. A fájljait viszont nem zárja ki az iOS készülékmentéseiből. Ha iCloud-mentést vagy számítógépes mentést használsz, a mentésbe ezért bekerülhet a Hőnapló a koordinátákkal, az alvásadatok az importált pulzussal és alvásfázisokkal, a beállítások és a diagnosztikai naplók is. Hogy ez a másolat hogyan tárolódik, azt a mentési beállításaid és a mentés szolgáltatója határozza meg.
+A CoolGuard az adatait a saját, a widgetjével is megosztott tárhelyén tárolja a készülékeden. Nincs saját iCloud-szinkronja.
+
+Az 1.4.2-es verziótól a CoolGuard kizárja az iOS készülékmentéseiből az Egészség appból átvett pulzus és alvásfázisok saját másolatát. Az eredeti adatok az Egészség appban maradnak.
+
+A többi fájlját a CoolGuard nem zárja ki a mentésekből. Ha iCloud-mentést vagy számítógépes mentést használsz, a mentésbe ezért bekerülhet a Hőnapló a koordinátákkal, a CoolGuard saját alvásmérésének adatai, a beállítások és a diagnosztikai naplók. A beállítások között vannak azok a kalibrációs értékek is, amelyeket a CoolGuard az alvásbecsléshez az átvett adatokból számol. A korábbi verziókkal készült mentésekben az importált pulzus és alvásfázisok is szerepelhetnek. Hogy ez a másolat hogyan tárolódik, azt a mentési beállításaid és a mentés szolgáltatója határozza meg.
 
 A CoolGuard az iOS beépített védelmére támaszkodik, saját titkosítást nem ad hozzá.
 
